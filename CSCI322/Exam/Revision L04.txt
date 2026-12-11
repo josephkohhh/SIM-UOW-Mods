@@ -125,7 +125,7 @@ without rebuilding the entire storage system.
 use Logical Volume Management (LVM) which allows storage to be expanded 
 without rebuilding the entire storage system 
 - Install new disks to the server to increase storage capacity
-- Create physical volume (PV) so they can be managed by LVM using pvcreate
+- Create physical volume (PV) so they can be managed by LVM using pvcreate    
 - Add the new PVs to the existing VG using vgextend. this combines storage cap of multiple disks
 - Increase the size of the existing LV using lvextend to allocate the additional storage
 - Expand the filesystem using resize2fs (for ext4) so the operating system can use the newly allocated space
