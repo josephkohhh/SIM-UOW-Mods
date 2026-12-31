@@ -38,6 +38,13 @@ Firewall monitors and filters network traffic based on predefined rules.
 - MITM – intercepting and potentially modifying communication between two parties.
 
 
+| Malware | Main purpose                                                 |
+| ------- | ------------------------------------------------------------ |
+| Trojan  | Disguises itself as legitimate software                      |
+| Rabbit  | Replicates rapidly and consumes system resources             |
+| Rootkit | Hides malicious activities and maintains unauthorised access |
+
+
 5. 2 ways to improve UNIX system security
 - Regularly patch and update software
 - Configure correct file permissions and disable unnecessary svcs
