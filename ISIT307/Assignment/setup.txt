@@ -1,0 +1,29 @@
+http://localhost/
+http://127.0.0.1/
+http://localhost/phpmyadmin5.2.3/
+
+Windows:
+install from https://wampserver.aviatechno.net/?lang+=+en&utm_source=chatgpt.com 
+- I installed all VC++ packages and WAMP server
+
+To link VSCode:
+- C:\wamp64\www
+- create a project folder
+- open vscode and open the project foler 
+- create 1st php file 
+- write codes and save
+- visit http://localhost/project_name/ to test
+
+
+
+MacOS:
+install from  https://www.mamp.info/en/downloads/?utm_source=chatgpt.com
+- Install MAMP
+
+To link VSCode:
+- /Applications/MAMP/htdocs/
+- create a project folder
+- open vscode and open the project foler 
+- create 1st php file 
+- write codes and save
+- visit http://localhost/project_name/ to test

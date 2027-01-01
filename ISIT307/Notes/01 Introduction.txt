@@ -1,0 +1,7 @@
+Introduction 
+- PHP syntax and basic structure
+- Variables and constants
+- Data types
+- Operators and expressions
+
+
