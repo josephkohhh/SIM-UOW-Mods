@@ -2,6 +2,12 @@ http://localhost/
 http://127.0.0.1/
 http://localhost/phpmyadmin5.2.3/
 
+
+http://localhost:8888
+http://localhost:8888/MAMP/
+http://localhost:8888/phpMyAdmin5/
+
+
 Windows:
 install from https://wampserver.aviatechno.net/?lang+=+en&utm_source=chatgpt.com 
 - I installed all VC++ packages and WAMP server
@@ -21,9 +27,10 @@ install from  https://www.mamp.info/en/downloads/?utm_source=chatgpt.com
 - Install MAMP
 
 To link VSCode:
+- cmd + shift + G to open finder 
 - /Applications/MAMP/htdocs/
 - create a project folder
 - open vscode and open the project foler 
 - create 1st php file 
 - write codes and save
-- visit http://localhost/project_name/ to test
+- visit http://localhost:8888/project_name/ to test
