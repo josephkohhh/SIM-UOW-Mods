@@ -1,0 +1,26 @@
+ISIT332 - Biz Process Mgt
+
+
+Assignment 1: 20% (Topics covered in Tut1,2,3)
+individual 
+
+
+Assignment 2: 30%
+group work (3-4)
+
+
+Final Exam: 50% 
+
+20 MCQ worth 0.5 marks (10 marks)
+6 Qn worth 5 marks each (30 marks)
+
+
+Sample qn:
+What are the main ingredients of a business process?
+Use an example to illustrate your answer.
+
+Business Process Management (BPM) can be viewed as continuous cycle comprising many phases. 
+Draw a diagram that explains this cycle and describe what each phase does in this cycle.
+
+The following BPMN diagram models a business process for reimbursing expenses.
+Write your interpretation of this process in plain language.

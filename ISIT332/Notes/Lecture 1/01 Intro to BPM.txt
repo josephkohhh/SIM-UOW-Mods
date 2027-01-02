@@ -1,0 +1,68 @@
+Intro to BPM
+
+Section A:
+
+1. Which of the following best defines a business process?
+   Related events, activities and decision points involving actors and objects that produce an outcome of value
+
+2. What is the main purpose of Business Process Management (BPM)?
+   To improve, manage and control processes to achieve organisational objectives
+
+3. According to BPM, how does IT contribute to business value?
+   IT enables process changes that create business valu
+
+4. What is the main difference between CPI and BPR?
+   CPI makes incremental improvements; BPR radically redesigns processes
+
+5. Which BPM lifecycle phase produces the as-is process model?
+   Discovery
+
+6. What is the correct sequence of the BPM lifecycle?
+   Identification → Discovery → Analysis → Redesign → Implementation → Monitoring
+
+7. As-is vs To-be
+   As-is = (Current process)
+   To-be = (Improved process)
+
+8. Rise and Fall of BPR
+
+- Rise of BPR cuz wanted to reduce costs, save time & improve efficiency
+- Fall of BPR cuz too radical (difficult & risky), excuse for companies to cut jobs & overpromising
+
+Section B:
+
+1. What are the main ingredients of a business process?
+   Use an example to illustrate your answer.
+
+A biz process consists of
+
+- events
+- activities
+- decision points
+- actors
+- customers
+- objects
+- outcomes
+
+For Ex, in an online purchasing process, a customer places an order (event),
+an employee processes it (activity), the system checks payment (decision point),
+the customer and employee are (actors), the order and payment are (objects), and
+the (customer) receives the purchased product (outcome)
+
+2. Explain the BPM lifecycle. Draw a diagram and describe each phase.
+
+BPM lifecycle:
+Identification → Discovery → Analysis → Redesign → Implementation → Monitoring → back to Discovery
+
+- Identification selects processes and performance measures
+- Discovery documents the as-is process
+- Analysis identifies weaknesses
+- Redesign develops the to-be process
+- Implementation introduces changes and automation
+- Monitoring evaluates performance and identifies further improvements
+
+3. Differentiate between Continuous Process Improvement (CPI) and Business Process Re-engineering (BPR)
+
+CPI improves an existing process through gradual, incremental changes while maintaining its basic structure.
+
+BPR fundamentally questions existing assumptions and redesigns the process to achieve significant improvements or breakthroughs.

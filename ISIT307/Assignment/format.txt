@@ -1,0 +1,17 @@
+ISIT307 - Web Server Programming
+
+
+Assignment 1: 25% 
+group work (2 students) 
+
+
+Assignment 2: 25% 
+individual 
+
+
+Final Exam: 50%
+Part A: short & long answer (theory) questions
+4 qn x 5 marks = 20 marks 
+
+Part B: coding questions 
+5 questions x 6 marks = 30 marks 
